@@ -9,3 +9,5 @@ This is how a simple text is edited...
 
 ***
 
+see [page 2](page-2)
+
