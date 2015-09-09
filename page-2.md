@@ -4,4 +4,6 @@
 
 some text
 
-Trying to solve issue phirg/zealous-octo-barnacle#1
+Trying to solve 
+ - [ ] [issue#1](/phirg/zealous-octo-barnacle/issue/1)
+ - [X] no issue?
