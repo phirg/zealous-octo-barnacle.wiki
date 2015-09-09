@@ -5,5 +5,5 @@
 some text
 
 Trying to solve 
- - [ ] [issue#1](/phirg/zealous-octo-barnacle/issue/1)
+ - [ ] [issue#1](/phirg/zealous-octo-barnacle/issues/1)
  - [X] no issue?
